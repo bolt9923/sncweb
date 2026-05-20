@@ -1,0 +1,128 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SNC Marketplace</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background: #050816;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between p-5 border-b border-gray-800">
+    <h1 class="text-2xl font-bold text-cyan-400">
+      SNC Marketplace
+    </h1>
+
+    <div class="space-x-4">
+      <a href="#" class="hover:text-cyan-400">Home</a>
+      <a href="#" class="hover:text-cyan-400">Products</a>
+      <a href="#" class="hover:text-cyan-400">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="text-center py-20 px-5">
+    <h2 class="text-5xl font-bold mb-5">
+      Buy & Sell Anything
+    </h2>
+
+    <p class="text-gray-400 text-lg mb-8">
+      Modern marketplace website with beautiful UI
+    </p>
+
+    <button class="bg-cyan-500 hover:bg-cyan-600 px-8 py-3 rounded-xl text-lg font-bold">
+      Explore Products
+    </button>
+  </section>
+
+  <!-- Products -->
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-6 px-8 pb-20">
+
+    <!-- Product -->
+    <div class="glass card rounded-2xl overflow-hidden">
+      <img src="https://picsum.photos/400/250?1" class="w-full"/>
+      <div class="p-5">
+        <h3 class="text-xl font-bold mb-2">Gaming Laptop</h3>
+        <p class="text-gray-400 mb-3">
+          High performance gaming laptop.
+        </p>
+
+        <div class="flex justify-between items-center">
+          <span class="text-cyan-400 text-xl font-bold">$999</span>
+
+          <button class="bg-cyan-500 px-4 py-2 rounded-lg hover:bg-cyan-600">
+            Buy
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product -->
+    <div class="glass card rounded-2xl overflow-hidden">
+      <img src="https://picsum.photos/400/250?2" class="w-full"/>
+      <div class="p-5">
+        <h3 class="text-xl font-bold mb-2">Smartphone</h3>
+        <p class="text-gray-400 mb-3">
+          Latest flagship smartphone.
+        </p>
+
+        <div class="flex justify-between items-center">
+          <span class="text-cyan-400 text-xl font-bold">$699</span>
+
+          <button class="bg-cyan-500 px-4 py-2 rounded-lg hover:bg-cyan-600">
+            Buy
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product -->
+    <div class="glass card rounded-2xl overflow-hidden">
+      <img src="https://picsum.photos/400/250?3" class="w-full"/>
+      <div class="p-5">
+        <h3 class="text-xl font-bold mb-2">Wireless Headphones</h3>
+        <p class="text-gray-400 mb-3">
+          Noise cancelling premium audio.
+        </p>
+
+        <div class="flex justify-between items-center">
+          <span class="text-cyan-400 text-xl font-bold">$199</span>
+
+          <button class="bg-cyan-500 px-4 py-2 rounded-lg hover:bg-cyan-600">
+            Buy
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-800 p-5 text-center text-gray-500">
+    © 2026 SNC Marketplace. All rights reserved.
+  </footer>
+
+</body>
+</html>
